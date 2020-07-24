@@ -1,0 +1,9 @@
+- Safegraph Mobility Data
+  - To understand business closure
+  - To see the effect of weather predictions on traffic
+  - Social Distancing Metrics
+- Factors affecting grades of an undergraduate -- Dataset by CnA,IIT-G
+- Self Browser History of the past 1 year
+- Flight Delay Prediction
+- CDR /IPDR Data
+- 20M database by movielens
