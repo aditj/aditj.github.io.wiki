@@ -10,3 +10,4 @@ Why do we feel jealous -- low self esteem + biological
 > https://www.as.uky.edu/users/rhsmit00
 > Paradoxically, this most socially driven of emotions is among the least socially acceptable to confess to.
 > How to deal with it?
+- The Conquest of Happiness 
