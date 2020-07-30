@@ -14,3 +14,5 @@ Why do we feel jealous -- low self esteem + biological
 - Detach yourself, see yourself as someone different
 - https://www.sciencedaily.com/releases/2015/11/151104124648.htm
 - http://plato.stanford.edu/entries/envy/#3
+- https://www.researchgate.net/publication/26256430_Leveling_Up_and_Down_The_Experiences_of_Benign_and_Malicious_Envy
+- http://www.oxfordscholarship.com/view/10.1093/acprof:oso/9780195327953.001.0001/acprof-9780195327953-chapter-4
